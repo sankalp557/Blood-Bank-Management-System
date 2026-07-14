@@ -1,0 +1,28 @@
+.hero {
+    background: linear-gradient(135deg, #dc3545, #b02a37);
+    color: white;
+    padding: 80px 20px;
+    border-radius: 15px;
+}
+
+.feature-card {
+    transition: 0.3s;
+    border-radius: 15px;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+
+.footer {
+    background: #212529;
+    color: white;
+    padding: 20px;
+    margin-top: 60px;
+    text-align: center;
+}
+
+.hero button {
+    width: 140px;
+}
